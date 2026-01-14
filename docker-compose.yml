@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  mintlify:
+    build: .
+    container_name: mintlify-dev
+    ports:
+      - "3000:3000"
+    volumes:
+      # Mount the parent directory (where your mintlify project lives)
+      - ../:/mintlify-project:cached
+    working_dir: /mintlify-project
+    command: ["mintlify", "dev", "--port", "3000", "--host", "0.0.0.0"]

@@ -1,0 +1,6 @@
+dist/
+node_modules/
+*.log
+.DS_Store
+mintlify-container
+mintlify-container.config.json
